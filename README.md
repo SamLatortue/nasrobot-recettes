@@ -23,6 +23,22 @@ un supermarché ou une société de nettoyage.
 | [Checklist — la démonstration sur site](recettes/checklist-demonstration.md) | Ce qu'on vérifie pendant la démo |
 | [Méthode de calcul de rentabilité](recettes/calcul-rentabilite.md) | La formule ROI en 5 étapes |
 
+## Script de calcul de rentabilité
+
+Deux scripts autonomes (zéro dépendance) implémentent le même modèle que le
+calculateur de nasrobot.fr, en **Python** et en **Node.js** :
+
+```bash
+# Python
+python3 calcul-rentabilite.py --couverts-par-service 40 --distance-m 25
+
+# Node.js
+node calcul-rentabilite.js --couverts-par-service 40 --distance-m 25
+```
+
+Résultat : heures de personnel libérées par mois, valeur brute, puis valeur nette
+après le loyer. Estimation indicative, à affiner lors de la démonstration.
+
 ## Contribuer
 
 Les contributions sont les bienvenues :
